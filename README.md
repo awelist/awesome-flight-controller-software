@@ -47,6 +47,7 @@ Flight controller software enables the stabilization, navigation, and automation
 - [AirSim](https://github.com/microsoft/AirSim) – Open-source simulator for drones using Unreal Engine.
 - [Gazebo](https://gazebosim.org/) – Popular simulation tool integrated with PX4 and ROS.
 - [RotorS](https://github.com/ethz-asl/rotors_simulator) – Modular simulation framework for MAV research.
+- [Kestrel Autonomy](https://github.com/Darthh/kestrel-autonomy) – Open-source simulator for GPS-denied UAV navigation, GNSS jamming and sensor faults.
 
 ## Configuration & Tuning Tools
 
