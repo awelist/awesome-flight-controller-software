@@ -1,41 +1,63 @@
-doc "Awesome Name" {
+doc "Awesome Flight Controller Software" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of open-source and high-quality flight controller software projects, tools, and resources for drones, UAVs, and robotics.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | Flight controller software enables the stabilization, navigation, and automation of flying vehicles. It integrates sensors, actuators, and control algorithms, supporting quadcopters, fixed-wing, VTOL, and hybrid drones.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Major Open-Source Flight Controller Software" {
+    | - [ArduPilot](https://ardupilot.org/) – Versatile, feature-rich autopilot supporting multicopters, fixed-wing, submarines, and more.
+    | - [PX4](https://px4.io/) – Professional-grade open-source flight control software supporting diverse vehicles.
+    | - [Paparazzi UAV](https://paparazziuav.org/) – Mature open-source framework used in research and academia.
+    | - [Tau Labs](https://github.com/TauLabs/TauLabs) – Open-source firmware with safety and flexibility in mind.
+    | - [iNav](https://github.com/iNavFlight/inav) – GPS-assisted flight controller firmware focused on navigation.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Racing & Freestyle" {
+    | - [BetaFlight](https://github.com/betaflight/betaflight) – Popular for FPV racing and freestyle quadcopters.
+    | - [Cleanflight](https://github.com/cleanflight/cleanflight) – Lightweight firmware optimized for racing drones.
+    | - [EmuFlight](https://github.com/emuflight/EmuFlight) – Fork of BetaFlight focusing on alternative flight characteristics and features.
+  }
+
+  section "Fixed-Wing & VTOL" {
+    | - [OpenPilot](https://github.com/OpenPilot/OpenPilot) – Historical project that influenced many modern FC firmware platforms.
+    | - [Librepilot](https://librepilot.atlassian.net/) – Successor to OpenPilot, focusing on stability and ease of use.
+    | - [MWP (MultiWii Pro)](https://github.com/multiwii/multiwii-firmware) – Legacy project that inspired many modern FC firmwares.
+  }
+
+  section "Simulation & Testing" {
+    | - [AirSim](https://github.com/microsoft/AirSim) – Open-source simulator for drones using Unreal Engine.
+    | - [Gazebo](https://gazebosim.org/) – Popular simulation tool integrated with PX4 and ROS.
+    | - [RotorS](https://github.com/ethz-asl/rotors_simulator) – Modular simulation framework for MAV research.
+  }
+
+  section "Configuration & Tuning Tools" {
+    | - [QGroundControl](https://github.com/mavlink/qgroundcontrol) – Cross-platform ground control station software for PX4 and ArduPilot.
+    | - [Mission Planner](https://ardupilot.org/planner/) – Full-featured Windows-based GCS for ArduPilot.
+    | - [Betaflight Configurator](https://github.com/betaflight/betaflight-configurator) – Cross-platform GUI for configuring BetaFlight firmware.
+  }
+
+  section "Learning & Community" {
+    | - [PX4 Community](https://px4.io/community/) – Community channels for PX4 development and support.
+    | - [ArduPilot Discourse](https://discuss.ardupilot.org/) – Forums for discussing ArduPilot development and usage.
+    | - [Betaflight Discord](https://discord.gg/betaflight) – Official BetaFlight community chat.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Open-Source Drone Firmware](https://github.com/brandonhimpfen/awesome-open-source-drone-firmware)** – Open-source autopilot and firmware projects.
+    | - **[Awesome Robotics](https://github.com/brandonhimpfen/awesome-robotics)** – Resources and tools for robotics development.
+    | - **[Awesome Aerospace Engineering](https://github.com/brandonhimpfen/awesome-aerospace-engineering)** – Aerospace and flight control resources.
   }
 
   section "Contribute" {
@@ -45,17 +67,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
