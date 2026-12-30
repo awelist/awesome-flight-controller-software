@@ -45,12 +45,15 @@ Flight controller software enables the stabilization, navigation, and automation
 - [AirSim](https://github.com/microsoft/AirSim) – Open-source simulator for drones using Unreal Engine.
 - [Gazebo](https://gazebosim.org/) – Popular simulation tool integrated with PX4 and ROS.
 - [RotorS](https://github.com/ethz-asl/rotors_simulator) – Modular simulation framework for MAV research.
+- [flightcheck](https://github.com/mealadev/flightcheck) – Automated post-flight diagnostics for vibration spikes, EKF innovations, and voltage sag.
 
 ## Configuration & Tuning Tools
 
 - [QGroundControl](https://github.com/mavlink/qgroundcontrol) – Cross-platform ground control station software for PX4 and ArduPilot.
 - [Mission Planner](https://ardupilot.org/planner/) – Full-featured Windows-based GCS for ArduPilot.
 - [Betaflight Configurator](https://github.com/betaflight/betaflight-configurator) – Cross-platform GUI for configuring BetaFlight firmware.
+- [paramc](https://github.com/mealadev/paramc) – Declarative airframe and parameter compiler with CI validation for ArduPilot and PX4.
+- [uloghaul](https://github.com/mealadev/uloghaul) – Automated MAVLink FTP flight log downloader for PX4 (.ulg) and ArduPilot (.BIN) controllers.
 
 ## Learning & Community
 
@@ -63,6 +66,8 @@ Flight controller software enables the stabilization, navigation, and automation
 - [Awesome Open-Source Drone Firmware](https://github.com/awelist/awesome-open-source-drone-firmware) – Open-source autopilot and firmware projects.
 - [Awesome Robotics](https://github.com/awelist/awesome-robotics) – Resources and tools for robotics development.
 - [Awesome Aerospace Engineering](https://github.com/awelist/awesome-aerospace-engineering) – Aerospace and flight control resources.
+- [Awesome Flight Log Analysis](https://github.com/awelist/awesome-flight-log-analysis) – Flight telemetry ingestion and post-flight analysis tools.
+- [Awesome UAV Autonomy](https://github.com/awelist/awesome-uav-autonomy) – Autonomy stacks, path planning, and safety systems.
 
 ## Contribute
 
